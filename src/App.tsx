@@ -30,7 +30,7 @@ const INVITATION = {
   ],
 } as const;
 
-const backgroundMusic = "/01-Alex_Warren_-_Ordinary_(Wedding_version).mp3";
+const backgroundMusic = "/CHRISTIAN  WEDDING INVITE TEMPLATE.mp3";
 const googleScriptUrl = "https://script.google.com/macros/s/AKfycbyHN1BshRvxx96eATyW9C0rtkaNFXAoNAe9lh0TiO1uJ-eKzlwXTKglqTUSz5ZH-CoKqA/exec";
 
 const publicImagePath = (fileName: string) => `/images/${fileName.replaceAll(" ", "%20")}`;
@@ -292,7 +292,7 @@ export default function WeddingInvitation() {
                     className="mb-12"
                   >
                     <h2 className="font-playball text-4xl md:text-6xl text-white mb-2 drop-shadow-2xl">The Wedding of</h2>
-                    <p className="font-cinzel text-xl md:text-2xl text-white tracking-[0.3em] uppercase drop-shadow-lg">{INVITATION.couple.bride} & {INVITATION.couple.groom}</p>
+                    <p className="font-cinzel text-xl md:text-2xl text-white tracking-[0.3em] uppercase drop-shadow-lg">{INVITATION.couple.groom} & {INVITATION.couple.bride}</p>
                   </motion.div>
 
                   <button
@@ -351,7 +351,7 @@ export default function WeddingInvitation() {
                     transition={{ duration: 2, delay: 1.5 }}
                     className="font-cinzel text-xl md:text-4xl text-white tracking-[0.5em] uppercase font-bold drop-shadow-[0_2px_4px_rgba(0,0,0,0.1)]"
                   >
-                    {INVITATION.couple.bride} & {INVITATION.couple.groom}
+                    {INVITATION.couple.groom} & {INVITATION.couple.bride}
                   </motion.p>
                 </motion.div>
 
@@ -414,7 +414,7 @@ export default function WeddingInvitation() {
                   className="mt-10"
                 >
                   <h1 className="font-playball text-6xl sm:text-7xl md:text-8xl text-[#8B0000] italic leading-none">
-                    {INVITATION.couple.bride}
+                    {INVITATION.couple.groom}
                   </h1>
                   <div className="mt-6 flex items-center justify-center gap-5">
                     <div className="h-px w-14 bg-[#8B0000]/25" />
@@ -422,7 +422,7 @@ export default function WeddingInvitation() {
                     <div className="h-px w-14 bg-[#8B0000]/25" />
                   </div>
                   <h1 className="mt-6 font-playball text-6xl sm:text-7xl md:text-8xl text-[#8B0000] italic leading-none">
-                    {INVITATION.couple.groom}
+                    {INVITATION.couple.bride}
                   </h1>
                 </motion.div>
 
@@ -742,7 +742,7 @@ export default function WeddingInvitation() {
                     {INVITATION.date.displayLong}
                   </p>
                   <p className="text-[10px] md:text-xs uppercase tracking-[0.5em] text-[#8B0000]/50 font-bold">
-                    © 2026 {INVITATION.couple.bride} & {INVITATION.couple.groom}
+                    © 2026 {INVITATION.couple.groom} & {INVITATION.couple.bride}
                   </p>
                 </motion.div>
               </div>
